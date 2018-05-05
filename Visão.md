@@ -1,0 +1,2 @@
+**Visão**
+Explorar o mercado a fim de extrair produtos, encontrar possibilidades que visa um desenvolvimento em nossa sociedade e a popularização o uso das moedas digitais. Criar um mercado descentralizado, ou seja que as moedas possam ser usadas como meio de troca(escambo) sem a necessidade de moeda Fiat ou bancos.
