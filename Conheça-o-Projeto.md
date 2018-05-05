@@ -1,12 +1,9 @@
-Welcome to the sicloCoin wiki!
 **Conheça o Projeto SicloCoin.**
 A SicloCoin é uma nova moeda experimental que permite pagamentos anônimos instantâneos a qualquer pessoa, em qualquer lugar do mundo. 
 A SicloCoin usa tecnologia peer-to-peer para operar sem a necessidade de autoridade central.
 Projeto Social:
 
-**S.O.S Animal**
-Abandono e maus tratos. 
-Quando olhamos para o cenário dos Animais Domésticos, nos deparamos com uma situação de extrema necessidade e caos. São animais abandonados, maus tratos, crueldade, ONGs superlotadas e o que é pior, sem recursos para manter as despesas operacionais e manter os animais em condições saudáveis. Com a falta de recursos e descaso dos órgãos governamentais, por também se encontrarem em crise, as instituições de proteção aos animais vivem de doações voluntárias e o bom coração das pessoas que sempre se preocupam com o bem estar dos animais. A SicloCoin vem com uma ideia não para resolver todos os problemas desta área tão carente, mas de amenizar e contribuir através do mercado de tecnologia. Veja no item Projeto Social.
+
  
 **Visão**
 Explorar o mercado a fim de extrair produtos, encontrar possibilidades que visa um desenvolvimento em nossa sociedade e a popularização o uso das moedas digitais.
