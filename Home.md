@@ -1,4 +1,4 @@
-Welcome to the sicloCoin wiki!
+** Welcome to the sicloCoin wiki!
 Nome: SicloCoin
 Símbolo: Siclo
 Quantidade: 101.000.000
