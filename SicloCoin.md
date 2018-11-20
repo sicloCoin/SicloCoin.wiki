@@ -1,5 +1,6 @@
 **Conheça o Projeto SicloCoin.**
-A SicloCoin é uma nova moeda experimental que permite pagamentos anônimos instantâneos a qualquer pessoa, em qualquer lugar do mundo. 
+O Token SicloCoin está sendo desenvolvido com foco no mercado Pet, visando construir um ecossistema forte preenchendo espaços e aproveitando o enorme valor de mercado.
+
 A SicloCoin usa tecnologia peer-to-peer para operar sem a necessidade de autoridade central.
 
 **Informação Importante:**
